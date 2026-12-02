@@ -18,7 +18,7 @@ export default function IndexPage() {
           <div className="container flex flex-col items-center gap-4 py-16 text-center md:py-20 lg:py-24">
             <Announcement />
 
-            <h1 className="max-w-7xl text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl from-foreground via-foreground to-foreground/65 bg-linear-to-b bg-clip-text text-transparent">
+            <h1 className="max-w-7xl from-foreground via-foreground via-[calc(50%_-_0.075em)] to-foreground/65 to-[calc(100%_-_0.15em)] bg-linear-to-b bg-clip-text pb-[0.15em] -mb-[0.15em] text-4xl font-bold tracking-tight text-transparent sm:text-5xl md:text-6xl">
               Production-ready agents, made simple
             </h1>
 
