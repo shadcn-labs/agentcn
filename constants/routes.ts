@@ -21,4 +21,5 @@ export const ROUTES = {
   RSS: "/rss.xml",
   SITEMAP: "/sitemap.xml",
   SPONSOR: "/sponsor",
+  SUBSCRIBE: "/api/subscribe",
 } as const;
